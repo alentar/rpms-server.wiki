@@ -57,16 +57,30 @@ Device still not authorized by admin.
 }
 ```
 
+Device still not authorized by admin.
+
+### Device has no topic
+
+`HTTP 403 FORBIDDEN`
+
+```
+{
+    "message": "Device not has no topic",
+    "state": "wait"
+}
+```
+
 Device is not still assigned to a bed. So you have to wait
 
-### Device assigned
+### Device is operable 
 
 `HTTP 200 OK`
 
 ```
 {
     "id": "5abc83b52fd5563aa8e7e74c",
-    "status": "operate"
+    "status": "operate",
+    "mqttTopic": "some/topic/will/be/here"
 }
 ```
 
